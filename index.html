@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Duck GLTF</title>
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "./js/three.module.min.js",
+                "gltf": "./js/GLTFLoader.js"
+            }
+        }
+    </script>
+</head>
+<body>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+            background: #000;
+        }
+        #myCanvas {
+            display: block;
+            width: 100vw;
+            height: 100vh;
+        }
+
+        #btnCinematic {
+            position: fixed; right: 12px; top: 12px;
+            z-index: 10;
+            background: rgba(20,20,20,0.8);
+            color: #fff; border: 1px solid #555; border-radius: 6px;
+            padding: 14px 20px; cursor: pointer;
+            font: 16px system-ui, sans-serif;
+        }
+        #btnCinematic:hover { background: rgba(40,40,40,0.9); }
+    </style>
+    <div id="hud"></div>
+    <button id="btnCinematic" type="button">Lancer cinématique</button>
+    <canvas id="myCanvas"></canvas>
+    <script type="module" src="./js/script_projet.js"></script>
+</body>
+</html>
